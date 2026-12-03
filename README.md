@@ -1,38 +1,36 @@
 <p align="center">
-  <img width="100%" src="./assets/hero.svg" alt="Salve, miles! I'm Giáp Minh Hiển, an AI engineer in training: LLM applications, evaluation, and a backend foundation." />
+  <img width="100%" src="./assets/hero.svg" alt="Giáp Minh Hiển, AI engineer in training: LLM applications, evaluation and a backend foundation." />
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/hi%E1%BB%83n-gi%C3%A1p-85b0a63a0"><img height="40" src="./assets/btn-linkedin.svg" alt="LinkedIn" /></a>
   <a href="mailto:giaphien1008@gmail.com"><img height="40" src="./assets/btn-email.svg" alt="Email" /></a>
-  <a href="https://github.com/wickyhien18?tab=repositories"><img height="40" src="./assets/btn-repos.svg" alt="My repositories" /></a>
+  <a href="https://github.com/wickyhien18?tab=repositories"><img height="40" src="./assets/btn-repos.svg" alt="Repositories" /></a>
   <br />
+  <!-- UPDATE: location and availability line -->
   <sub>Hanoi, Vietnam · Open to AI Engineer internships and junior roles</sub>
 </p>
 
 ## About
 
-I started in backend engineering to learn how real applications are built. Now I build LLM applications and measure whether they actually work.
+I started with backend engineering to understand how real applications are built: APIs, authentication, databases and caching. I now apply that foundation to AI systems: retrieval-grounded answer engines, coding agents and evaluation harnesses.
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>AI systems</h3>
-      RAG, agents and citation-grounded answers.
-    </td>
-    <td width="33%" valign="top">
-      <h3>Evaluation</h3>
-      Tests, leakage checks and honest results.
-    </td>
-    <td width="33%" valign="top">
-      <h3>Backend foundation</h3>
-      APIs, auth, databases and caching.
-    </td>
-  </tr>
-</table>
+I care less about demos than about behaviour I can measure: relevance cut-offs set from data, tests that run offline, and honest reporting of results, including negative ones. I use AI coding assistants, and I treat their output as unverified until tests, reference implementations or measurements confirm it.
+
+- **Focus:** LLM applications, evaluation, backend engineering
+- **Education:** B.Sc. Information Technology, University of Transport and Communications (UTC), Hanoi, 2023-2027
+- **Location:** Hanoi, Vietnam
+- **Open to:** AI Engineer internships and junior roles
 
 <p align="center">
-  <img width="100%" src="./assets/terminal.svg" alt="Character sheet. Class: AI Engineer (apprentice). Starter deck: Backend, APIs, auth, databases, caching. Current run: ML foundations. Next floor: Docker and CI/CD." />
+  <img width="100%" src="./assets/pillars.svg" alt="Focus areas. AI systems: RAG, agents and citation-grounded answers. Evaluation: tests, leakage checks and honest results. Backend foundation: APIs, auth, databases and caching." />
+</p>
+
+## Current run
+
+<!-- UPDATE: move nodes in build/generate_assets.py (MAP_NODES), then run the script -->
+<p align="center">
+  <img width="100%" src="./assets/map.svg" alt="Roadmap. Cleared: backend foundation, LLM applications, evaluation. In progress: ML foundations (Python, linear algebra, probability). Ahead: Docker and CI/CD, dependable LLM apps, and the goal, AI Engineer." />
 </p>
 
 <img width="100%" src="./assets/divider.svg" alt="" />
@@ -41,65 +39,95 @@ I started in backend engineering to learn how real applications are built. Now I
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/wickyhien18/AI-Powered-Search-Engine">Wire Search</a></h3>
-      A Perplexity-style answer engine: live web search, numbered sources and clickable <code>[n]</code> citations.<br /><br />
-      <b>Relevance cut-off (0.20) set from 82 measured results.</b><br /><br />
-      <sub>Python · FastAPI · Next.js · Redis · Groq · Tavily</sub>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/wickyhien18/AI-Powered-Search-Engine"><img width="100%" src="./assets/card-wire-search.svg" alt="Wire Search: a Perplexity-style answer engine with live web search, numbered sources and clickable [n] citations. Key result: relevance cut-off (0.20) set from 82 measured results. Python, FastAPI, Next.js, Redis, Groq, Tavily." /></a>
+      <br /><sub><a href="https://github.com/wickyhien18/AI-Powered-Search-Engine">Repository</a></sub>
     </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/wickyhien18/Vietnamese-Handwriting-OCR">Handwriting OCR + diacritic correction</a></h3>
-      Team project, submitted Nov 2026 and still in development. I own the evaluation: data splits, leakage control and metrics.<br /><br />
-      <b>Diacritics are only 11.3% of OCR errors, so the corrector made CER worse (12.27% → 13.72%). Reported as a negative result.</b><br /><br />
-      <sub>Python · PyTorch · CTC · Colab</sub>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/wickyhien18/Vietnamese-Handwriting-OCR"><img width="100%" src="./assets/card-handwriting-ocr.svg" alt="Handwriting OCR and diacritic correction: team project, Nov 2026, I own the evaluation. Key result: diacritics are only 11.3% of OCR errors, so the corrector made CER worse (12.27% to 13.72%), reported as a negative result. Python, PyTorch, CTC, Colab." /></a>
+      <br /><sub><a href="https://github.com/wickyhien18/Vietnamese-Handwriting-OCR">Repository</a></sub>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/wickyhien18/FullStack_Pharmacy">Pharmacy Wicky</a></h3>
-      Full-stack pharmacy platform: 40+ REST endpoints, JWT and RBAC, VNPAY payments. <a href="https://full-stack-pharmacy.vercel.app/">Live demo</a><br /><br />
-      <b>Redis cache-aside cut average API response time by 84%.</b><br /><br />
-      <sub>Node.js · Express · PostgreSQL · Prisma · Redis · React</sub>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/wickyhien18/FullStack_Pharmacy"><img width="100%" src="./assets/card-pharmacy-wicky.svg" alt="Pharmacy Wicky: full-stack pharmacy platform with 40+ REST endpoints, JWT and RBAC, VNPAY payments. Key result: Redis cache-aside cut average API response time by 84%. Node.js, Express, PostgreSQL, Prisma, Redis, React." /></a>
+      <br /><sub><a href="https://github.com/wickyhien18/FullStack_Pharmacy">Repository</a> · <a href="https://full-stack-pharmacy.vercel.app/">Live demo</a></sub>
     </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/wickyhien18/AI-Agent-Secretary">AI Agent Secretary</a></h3>
-      A terminal coding agent (LangGraph) with human approval before any write or code execution. Work in progress.<br /><br />
-      <b>Graded by an evaluation harness on the files it leaves on disk, not on what it says.</b><br /><br />
-      <sub>Python · LangGraph · Chroma · Docker</sub>
+    <td width="50%" valign="top" align="center">
+      <!-- UPDATE: work-in-progress status -->
+      <a href="https://github.com/wickyhien18/AI-Agent-Secretary"><img width="100%" src="./assets/card-ai-agent-secretary.svg" alt="AI Agent Secretary: a terminal coding agent (LangGraph) with human approval before any write or code execution, graded by an evaluation harness on the files it leaves on disk. Work in progress. Python, LangGraph, Chroma, Docker." /></a>
+      <br /><sub><a href="https://github.com/wickyhien18/AI-Agent-Secretary">Repository</a></sub>
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <sub>Also: <a href="https://github.com/wickyhien18/ai-invoice-accounting">AI Invoice Accounting</a> (<a href="https://ai-invoice-accounting.vercel.app/">UI preview</a>), a team graduation project where I work on the OCR stage.</sub>
+  <a href="https://github.com/wickyhien18/ai-invoice-accounting"><img width="100%" src="./assets/card-ai-invoice-accounting.svg" alt="AI Invoice Accounting: team graduation project, AI-assisted invoice data entry for accountants. My part: the OCR stage that reads invoices. Python, FastAPI, PaddleOCR, React." /></a>
+  <br /><sub><a href="https://github.com/wickyhien18/ai-invoice-accounting">Repository</a> · <a href="https://ai-invoice-accounting.vercel.app/">UI preview</a></sub>
 </p>
+
+### Project details
+
+<details>
+<summary><b>Wire Search</b>: how it works and what was measured</summary>
+<br />
+
+A question goes to live web search, an LLM writes the answer from numbered sources, and every claim carries a clickable `[n]` citation. Follow-up questions are rewritten into standalone queries. It began as a hybrid-retrieval RAG system over a news archive and was rebuilt around web search.
+
+- Calibrated the relevance cut-off from data: across 82 measured results, junk pages scored at most 0.059 and relevant ones at least 0.323, so a 0.20 threshold removes junk before it reaches the LLM.
+- Rate limiter in Redis, one atomic Lua script, protecting the free-tier search quota.
+- Offline test suite with mocked search, LLM and Redis, run in GitHub Actions.
+
+`Python` `FastAPI` `Next.js` `LangChain` `Groq` `Tavily` `Redis` `Qdrant`
+
+</details>
+
+<details>
+<summary><b>Handwriting OCR + diacritic correction</b>: evaluation design and a negative result</summary>
+<br />
+
+A team of three, started as a university machine-learning project (submitted Nov 2026). A CRNN-CTC model reads a handwritten line, then a corrector fixes diacritics. The research question: how much does the correction step reduce OCR errors, and when does it make them worse? My part is the evaluation: data splits, leakage control, metrics and a real-handwriting test set.
+
+- Splitting by page left about 96% of validation and test lines overlapping the training text. Splitting by passage reduced that to 0.2% and 2.1%.
+- Diacritic errors are only 11.3% of character errors, so even a perfect corrector gains at most 1.53 CER points. The actual corrector increased validation CER from 12.27% to 13.72%. Reported as a negative result, with its caveats, in the repo.
+
+`Python` `PyTorch` `CTC` `scikit-learn` `Google Colab`
+
+</details>
+
+<details>
+<summary><b>Pharmacy Wicky</b>: backend architecture, performance and security</summary>
+<br />
+
+A full-stack pharmacy e-commerce platform, and the project where I learned to ship backend software end to end. [Live demo](https://full-stack-pharmacy.vercel.app/)
+
+- 40+ REST endpoints in a layered architecture (repository, service, controller, route).
+- Replaced N+1 Prisma queries with raw SQL (`JOIN`, `JSON_AGG`, window functions).
+- Redis cache-aside on product data cut average API response time by 84%.
+- Short-lived JWT access tokens with HttpOnly refresh cookies, token revocation, Google OAuth and role-based access control (admin, staff, customer).
+- VNPAY payment integration with signature verification, and a full order lifecycle: create, cancel or return, admin approval.
+
+`Node.js` `Express` `PostgreSQL` `Prisma` `Redis` `React` `Tailwind CSS`
+
+</details>
+
+<details>
+<summary><b>AI Agent Secretary</b> and <b>AI Invoice Accounting</b></summary>
+<br />
+
+**AI Agent Secretary** is a terminal coding agent that answers questions about a local codebase and makes small edits, with human approval before any write or code execution. An evaluation harness grades it on the files it leaves on disk, not on what it says. *Work in progress.*
+
+**AI Invoice Accounting** is a team graduation project: AI-assisted invoice data entry for accountants. I work on the OCR stage that reads invoices.
+
+</details>
 
 <img width="100%" src="./assets/divider.svg" alt="" />
 
 ## Toolkit
 
-<table>
-  <tr>
-    <td align="right"><b>AI and LLM</b></td>
-    <td>RAG · agents · LangChain · LangGraph · Qdrant · Chroma · evaluation</td>
-  </tr>
-  <tr>
-    <td align="right"><b>Backend</b></td>
-    <td>FastAPI · Express · REST · JWT and RBAC · layered architecture</td>
-  </tr>
-  <tr>
-    <td align="right"><b>Data</b></td>
-    <td>PostgreSQL · Prisma · Redis · SQLite</td>
-  </tr>
-  <tr>
-    <td align="right"><b>Tooling</b></td>
-    <td>Git · GitHub Actions · Docker · Postman</td>
-  </tr>
-  <tr>
-    <td align="right"><b>Languages</b></td>
-    <td>Python · JavaScript · TypeScript (basic) · SQL</td>
-  </tr>
-</table>
+<p align="center">
+  <img width="100%" src="./assets/toolkit.svg" alt="Toolkit. LLM apps: RAG, agents, LangChain, LangGraph, Qdrant, Chroma, prompting. ML and evaluation: PyTorch, scikit-learn, CRNN-CTC, PaddleOCR, evaluation. Backend: FastAPI, Express, REST, JWT and RBAC, layered architecture. Data: PostgreSQL, Prisma, Redis, SQLite. Frontend: React, Next.js, Tailwind. Tooling: Git, GitHub Actions, Docker, Postman, Supabase. Languages: Python, JavaScript, TypeScript (basic), SQL." />
+</p>
 
 ## Off the clock
 
@@ -108,7 +136,7 @@ I play roguelikes and deckbuilders: Balatro, Slay the Spire, Darkest Dungeon, Ri
 <img width="100%" src="./assets/divider.svg" alt="" />
 
 <p align="center">
-  <img width="100%" src="./assets/footer.svg" alt="Rest at the campfire. Keep the flame lit." />
+  <img width="100%" src="./assets/footer.svg" alt="GG. Start another run. Thanks for reading." />
 </p>
 
 <p align="center">

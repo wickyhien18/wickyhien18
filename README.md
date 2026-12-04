@@ -28,9 +28,9 @@ I care less about demos than about behaviour I can measure: relevance cut-offs s
 
 ## Current run
 
-<!-- UPDATE: move nodes in build/generate_assets.py (MAP_NODES), then run the script -->
+<!-- UPDATE: change MAP_NODES in build/generate_assets.py, run the script, and keep this alt text in sync -->
 <p align="center">
-  <img width="100%" src="./assets/map.svg" alt="Roadmap. Cleared: backend foundation, LLM applications, evaluation. In progress: ML foundations (Python, linear algebra, probability). Ahead: Docker and CI/CD, dependable LLM apps, and the goal, AI Engineer." />
+  <img width="100%" src="./assets/map.svg" alt="Roadmap, no dates. Cleared: backend foundation, LLM apps, evaluation. In progress: ML foundations (Python, linear algebra, probability). Ahead, in order: 1 first AI role (intern or trainee); 2 ship and monitor (Docker, CI/CD, deploy, logs), the shared base for both paths; 3 MLOps (experiment tracking, data and model versions); optional DevOps branch (infrastructure as code, Kubernetes). Goal: AI / ML Engineer, MLOps, then specialise in platform, models or product." />
 </p>
 
 <img width="100%" src="./assets/divider.svg" alt="" />
@@ -41,29 +41,24 @@ I care less about demos than about behaviour I can measure: relevance cut-offs s
   <tr>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/wickyhien18/AI-Powered-Search-Engine"><img width="100%" src="./assets/card-wire-search.svg" alt="Wire Search: a Perplexity-style answer engine with live web search, numbered sources and clickable [n] citations. Key result: relevance cut-off (0.20) set from 82 measured results. Python, FastAPI, Next.js, Redis, Groq, Tavily." /></a>
-      <br /><sub><a href="https://github.com/wickyhien18/AI-Powered-Search-Engine">Repository</a></sub>
     </td>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/wickyhien18/Vietnamese-Handwriting-OCR"><img width="100%" src="./assets/card-handwriting-ocr.svg" alt="Handwriting OCR and diacritic correction: team project, Nov 2026, I own the evaluation. Key result: diacritics are only 11.3% of OCR errors, so the corrector made CER worse (12.27% to 13.72%), reported as a negative result. Python, PyTorch, CTC, Colab." /></a>
-      <br /><sub><a href="https://github.com/wickyhien18/Vietnamese-Handwriting-OCR">Repository</a></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/wickyhien18/FullStack_Pharmacy"><img width="100%" src="./assets/card-pharmacy-wicky.svg" alt="Pharmacy Wicky: full-stack pharmacy platform with 40+ REST endpoints, JWT and RBAC, VNPAY payments. Key result: Redis cache-aside cut average API response time by 84%. Node.js, Express, PostgreSQL, Prisma, Redis, React." /></a>
-      <br /><sub><a href="https://github.com/wickyhien18/FullStack_Pharmacy">Repository</a> · <a href="https://full-stack-pharmacy.vercel.app/">Live demo</a></sub>
     </td>
     <td width="50%" valign="top" align="center">
       <!-- UPDATE: work-in-progress status -->
       <a href="https://github.com/wickyhien18/AI-Agent-Secretary"><img width="100%" src="./assets/card-ai-agent-secretary.svg" alt="AI Agent Secretary: a terminal coding agent (LangGraph) with human approval before any write or code execution, graded by an evaluation harness on the files it leaves on disk. Work in progress. Python, LangGraph, Chroma, Docker." /></a>
-      <br /><sub><a href="https://github.com/wickyhien18/AI-Agent-Secretary">Repository</a></sub>
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <a href="https://github.com/wickyhien18/ai-invoice-accounting"><img width="100%" src="./assets/card-ai-invoice-accounting.svg" alt="AI Invoice Accounting: team graduation project, AI-assisted invoice data entry for accountants. My part: the OCR stage that reads invoices. Python, FastAPI, PaddleOCR, React." /></a>
-  <br /><sub><a href="https://github.com/wickyhien18/ai-invoice-accounting">Repository</a> · <a href="https://ai-invoice-accounting.vercel.app/">UI preview</a></sub>
+  <a href="https://github.com/wickyhien18/ai-invoice-accounting"><img width="100%" src="./assets/card-ai-invoice-accounting.svg" alt="AI Invoice Accounting: team project, AI-assisted invoice data entry for accountants. My part: the OCR stage that reads invoices. Python, FastAPI, PaddleOCR, React." /></a>
 </p>
 
 ### Project details
@@ -99,7 +94,7 @@ A team of three, started as a university machine-learning project (submitted Nov
 <summary><b>Pharmacy Wicky</b>: backend architecture, performance and security</summary>
 <br />
 
-A full-stack pharmacy e-commerce platform, and the project where I learned to ship backend software end to end. [Live demo](https://full-stack-pharmacy.vercel.app/)
+A full-stack pharmacy e-commerce platform, and the project where I learned to ship backend software end to end.
 
 - 40+ REST endpoints in a layered architecture (repository, service, controller, route).
 - Replaced N+1 Prisma queries with raw SQL (`JOIN`, `JSON_AGG`, window functions).
@@ -117,7 +112,7 @@ A full-stack pharmacy e-commerce platform, and the project where I learned to sh
 
 **AI Agent Secretary** is a terminal coding agent that answers questions about a local codebase and makes small edits, with human approval before any write or code execution. An evaluation harness grades it on the files it leaves on disk, not on what it says. *Work in progress.*
 
-**AI Invoice Accounting** is a team graduation project: AI-assisted invoice data entry for accountants. I work on the OCR stage that reads invoices.
+**AI Invoice Accounting** is a team project: AI-assisted invoice data entry for accountants. I work on the OCR stage that reads invoices.
 
 </details>
 
@@ -131,14 +126,14 @@ A full-stack pharmacy e-commerce platform, and the project where I learned to sh
 
 ## Off the clock
 
-I play roguelikes and deckbuilders: Balatro, Slay the Spire, Darkest Dungeon, Risk of Rain 2, Megabonk, Tiny Rogues, Absolum and Clover Pit. The odd one out is The Farmer Was Replaced, a game where you automate a farm by writing code.
+I play roguelikes and deckbuilders. The odd one out is The Farmer Was Replaced, a game where you automate a farm by writing code.
+
+<p align="center">
+  <img width="100%" src="./assets/games.svg" alt="Games I play: Balatro (poker roguelike), Slay the Spire (deckbuilder), Darkest Dungeon (gothic turn-based RPG), Risk of Rain 2 (co-op roguelike shooter), Megabonk (3D survivors-like), Tiny Rogues (action roguelike), Absolum (beat 'em up roguelite), Clover Pit (slot-machine roguelike)." />
+</p>
 
 <img width="100%" src="./assets/divider.svg" alt="" />
 
 <p align="center">
   <img width="100%" src="./assets/footer.svg" alt="GG. Start another run. Thanks for reading." />
-</p>
-
-<p align="center">
-  <a href="mailto:giaphien1008@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/hi%E1%BB%83n-gi%C3%A1p-85b0a63a0">LinkedIn</a>
 </p>

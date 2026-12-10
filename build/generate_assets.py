@@ -39,10 +39,10 @@ PROJECTS = [
          label="KEY RESULT", key="Redis cache-aside cut average API response time by 84%.",
          chips=["Node.js", "Express", "PostgreSQL", "Prisma", "Redis", "React"]),
     dict(slug="ai-agent-secretary", suit="club", accent="#5fe0a0", art="terminal", tag="AGENT · WORK IN PROGRESS",
-         title="AI Agent Secretary",
-         desc="A terminal coding agent (LangGraph) with human approval before any write or code execution.",
-         label="HOW IT IS EVALUATED", key="Graded by an evaluation harness on the files it leaves on disk, not on what it says.",
-         chips=["Python", "LangGraph", "Chroma", "Docker"]),
+        title="AI Agent Secretary",
+        desc="A LangGraph assistant for a small pharmacy: every write needs approval, key rules are enforced in code.",
+        label="HOW IT IS EVALUATED", key="34 tasks graded on the final database state, not on how the answer is worded.",
+        chips=["Python", "LangGraph", "SQLite", "Gemini"]),
 ]
 # --- Wide card under the grid ---
 WIDE = dict(slug="ai-invoice-accounting", suit="diamond", accent="#b784ff", art="receipt", tag="TEAM PROJECT",
@@ -222,10 +222,12 @@ def pbox(x, y, w, h, fill, border=None, bw=3, n=4, shadow=None, sh=4, extra=""):
 
 # --------------------------- text measuring ---------------------------
 _FONT_PATHS = {
-    False: ["/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf", "C:/Windows/Fonts/arial.ttf",
+    False: ["/usr/share/fonts/liberation/LiberationSans-Regular.ttf",
+            "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf", "C:/Windows/Fonts/arial.ttf",
             "/Library/Fonts/Arial.ttf", "/System/Library/Fonts/Supplemental/Arial.ttf",
             "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"],
-    True:  ["/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf", "C:/Windows/Fonts/arialbd.ttf",
+    True:  ["/usr/share/fonts/liberation/LiberationSans-Bold.ttf",
+            "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf", "C:/Windows/Fonts/arialbd.ttf",
             "/Library/Fonts/Arial Bold.ttf", "/System/Library/Fonts/Supplemental/Arial Bold.ttf",
             "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"],
 }

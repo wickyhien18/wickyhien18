@@ -13,7 +13,7 @@
 
 ## About
 
-I started with backend engineering to understand how real applications are built: APIs, authentication, databases and caching. I now apply that foundation to AI systems: retrieval-grounded answer engines, coding agents and evaluation harnesses.
+I started with backend engineering to understand how real applications are built: APIs, authentication, databases and caching. I now apply that foundation to AI systems: retrieval-grounded answer engines, tool-using agents and evaluation harnesses.
 
 I care less about demos than about behaviour I can measure: relevance cut-offs set from data, tests that run offline, and honest reporting of results, including negative ones. I use AI coding assistants, and I treat their output as unverified until tests, reference implementations or measurements confirm it.
 
@@ -52,7 +52,7 @@ I care less about demos than about behaviour I can measure: relevance cut-offs s
     </td>
     <td width="50%" valign="top" align="center">
       <!-- UPDATE: work-in-progress status -->
-      <a href="https://github.com/wickyhien18/AI-Agent-Secretary"><img width="100%" src="./assets/card-ai-agent-secretary.svg" alt="AI Agent Secretary: a terminal coding agent (LangGraph) with human approval before any write or code execution, graded by an evaluation harness on the files it leaves on disk. Work in progress. Python, LangGraph, Chroma, Docker." /></a>
+      <a href="https://github.com/wickyhien18/AI-Agent-Secretary"><img width="100%" src="./assets/card-ai-agent-secretary.svg" alt="AI Agent Secretary: a LangGraph assistant for a small pharmacy (fake SQLite data). Every write needs user approval and key rules are enforced in code. An evaluation harness grades 34 tasks on the final database state. Work in progress. Python, LangGraph, SQLite, Gemini." /></a>
     </td>
   </tr>
 </table>
@@ -110,7 +110,7 @@ A full-stack pharmacy e-commerce platform, and the project where I learned to sh
 <summary><b>AI Agent Secretary</b> and <b>AI Invoice Accounting</b></summary>
 <br />
 
-**AI Agent Secretary** is a terminal coding agent that answers questions about a local codebase and makes small edits, with human approval before any write or code execution. An evaluation harness grades it on the files it leaves on disk, not on what it says. *Work in progress.*
+**AI Agent Secretary** is an operations assistant for a small pharmacy, built on LangGraph. Staff and admins ask about stock, expiry and sales, and can ask it to draft purchase orders or adjust stock. Every write needs the user's approval, and role checks, quantity checks and a medical-advice guard run in code, not only in the prompt. It runs on a fake database. _Work in progress._
 
 **AI Invoice Accounting** is a team project: AI-assisted invoice data entry for accountants. I work on the OCR stage that reads invoices.
 

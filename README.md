@@ -1,11 +1,11 @@
 <p align="center">
-  <img width="100%" src="./assets/hero.svg" alt="Giáp Minh Hiển, AI engineer in training: LLM applications, evaluation and a backend foundation." />
+  <img width="100%" src="https://cdn.jsdelivr.net/gh/wickyhien18/wickyhien18@main/assets/hero.svg" alt="Giáp Minh Hiển, AI engineer in training: LLM applications, evaluation and a backend foundation." />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/hi%E1%BB%83n-gi%C3%A1p-85b0a63a0"><img height="40" src="./assets/btn-linkedin.svg" alt="LinkedIn" /></a>
-  <a href="mailto:giaphien1008@gmail.com"><img height="40" src="./assets/btn-email.svg" alt="Email" /></a>
-  <a href="https://github.com/wickyhien18?tab=repositories"><img height="40" src="./assets/btn-repos.svg" alt="Repositories" /></a>
+  <a href="https://www.linkedin.com/in/hi%E1%BB%83n-gi%C3%A1p-85b0a63a0"><img height="40" src="https://cdn.jsdelivr.net/gh/wickyhien18/wickyhien18@main/assets/btn-linkedin.svg" alt="LinkedIn" /></a>
+  <a href="mailto:giaphien1008@gmail.com"><img height="40" src="https://cdn.jsdelivr.net/gh/wickyhien18/wickyhien18@main/assets/btn-email.svg" alt="Email" /></a>
+  <a href="https://github.com/wickyhien18?tab=repositories"><img height="40" src="https://cdn.jsdelivr.net/gh/wickyhien18/wickyhien18@main/assets/btn-repos.svg" alt="Repositories" /></a>
   <br />
   <!-- UPDATE: location and availability line -->
   <sub>Hanoi, Vietnam · Open to AI Engineer internships and junior roles</sub>
@@ -23,42 +23,42 @@ I care less about demos than about behaviour I can measure: relevance cut-offs s
 - **Open to:** AI Engineer internships and junior roles
 
 <p align="center">
-  <img width="100%" src="./assets/pillars.svg" alt="Focus areas. AI systems: RAG, agents and citation-grounded answers. Evaluation: tests, leakage checks and honest results. Backend foundation: APIs, auth, databases and caching." />
+  <img width="100%" src="https://cdn.jsdelivr.net/gh/wickyhien18/wickyhien18@main/assets/pillars.svg" alt="Focus areas. AI systems: RAG, agents and citation-grounded answers. Evaluation: tests, leakage checks and honest results. Backend foundation: APIs, auth, databases and caching." />
 </p>
 
 ## Current run
 
 <!-- UPDATE: change MAP_NODES in build/generate_assets.py, run the script, and keep this alt text in sync -->
 <p align="center">
-  <img width="100%" src="./assets/map.svg" alt="Roadmap, no dates. Cleared: backend foundation, LLM apps, evaluation. In progress: ML foundations (Python, linear algebra, probability). Ahead, in order: 1 first AI role (intern or trainee); 2 ship and monitor (Docker, CI/CD, deploy, logs), the shared base for both paths; 3 MLOps (experiment tracking, data and model versions); optional DevOps branch (infrastructure as code, Kubernetes). Goal: AI / ML Engineer, MLOps, then specialise in platform, models or product." />
+  <img width="100%" src="https://cdn.jsdelivr.net/gh/wickyhien18/wickyhien18@main/assets/map.svg" alt="Roadmap, no dates. Cleared: backend foundation, LLM apps, evaluation. In progress: ML foundations (Python, linear algebra, probability). Ahead, in order: 1 first AI role (intern or trainee); 2 ship and monitor (Docker, CI/CD, deploy, logs), the shared base for both paths; 3 MLOps (experiment tracking, data and model versions); optional DevOps branch (infrastructure as code, Kubernetes). Goal: AI / ML Engineer, MLOps, then specialise in platform, models or product." />
 </p>
 
-<img width="100%" src="./assets/divider.svg" alt="" />
+<img width="100%" src="https://cdn.jsdelivr.net/gh/wickyhien18/wickyhien18@main/assets/divider.svg" alt="" />
 
 ## Featured projects
 
 <table>
   <tr>
     <td width="50%" valign="top" align="center">
-      <a href="https://github.com/wickyhien18/AI-Powered-Search-Engine"><img width="100%" src="./assets/card-wire-search.svg" alt="Wire Search: a Perplexity-style answer engine with live web search, numbered sources and clickable [n] citations. Key result: relevance cut-off (0.20) set from 82 measured results. Python, FastAPI, Next.js, Redis, Groq, Tavily." /></a>
+      <a href="https://github.com/wickyhien18/AI-Powered-Search-Engine"><img width="100%" src="https://cdn.jsdelivr.net/gh/wickyhien18/wickyhien18@main/assets/card-wire-search.svg" alt="Wire Search: a Perplexity-style answer engine with live web search, numbered sources and clickable [n] citations. Key result: relevance cut-off (0.20) set from 82 measured results. Python, FastAPI, Next.js, Redis, Groq, Tavily." /></a>
     </td>
     <td width="50%" valign="top" align="center">
-      <a href="https://github.com/wickyhien18/Vietnamese-Handwriting-OCR"><img width="100%" src="./assets/card-handwriting-ocr.svg" alt="Handwriting OCR and diacritic correction: team project, Nov 2026, I own the evaluation. Key result: diacritics are only 11.3% of OCR errors, so the corrector made CER worse (12.27% to 13.72%), reported as a negative result. Python, PyTorch, CTC, Colab." /></a>
+      <a href="https://github.com/wickyhien18/Vietnamese-Handwriting-OCR"><img width="100%" src="https://cdn.jsdelivr.net/gh/wickyhien18/wickyhien18@main/assets/card-handwriting-ocr.svg" alt="Handwriting OCR and diacritic correction: team project, Nov 2026, I own the evaluation. Key result: diacritics are only 11.3% of OCR errors, so the corrector made CER worse (12.27% to 13.72%), reported as a negative result. Python, PyTorch, CTC, Colab." /></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
-      <a href="https://github.com/wickyhien18/FullStack_Pharmacy"><img width="100%" src="./assets/card-pharmacy-wicky.svg" alt="Pharmacy Wicky: full-stack pharmacy platform with 40+ REST endpoints, JWT and RBAC, VNPAY payments. Key result: Redis cache-aside cut average API response time by 84%. Node.js, Express, PostgreSQL, Prisma, Redis, React." /></a>
+      <a href="https://github.com/wickyhien18/FullStack_Pharmacy"><img width="100%" src="https://cdn.jsdelivr.net/gh/wickyhien18/wickyhien18@main/assets/card-pharmacy-wicky.svg" alt="Pharmacy Wicky: full-stack pharmacy platform with 40+ REST endpoints, JWT and RBAC, VNPAY payments. Key result: Redis cache-aside cut average API response time by 84%. Node.js, Express, PostgreSQL, Prisma, Redis, React." /></a>
     </td>
     <td width="50%" valign="top" align="center">
       <!-- UPDATE: work-in-progress status -->
-      <a href="https://github.com/wickyhien18/AI-Agent-Secretary"><img width="100%" src="./assets/card-ai-agent-secretary.svg" alt="AI Agent Secretary: a LangGraph assistant for a small pharmacy (fake SQLite data). Every write needs user approval and key rules are enforced in code. An evaluation harness grades 34 tasks on the final database state. Work in progress. Python, LangGraph, SQLite, Gemini." /></a>
+      <a href="https://github.com/wickyhien18/AI-Agent-Secretary"><img width="100%" src="https://cdn.jsdelivr.net/gh/wickyhien18/wickyhien18@main/assets/card-ai-agent-secretary.svg" alt="AI Agent Secretary: a LangGraph assistant for a small pharmacy (fake SQLite data). Every write needs user approval and key rules are enforced in code. An evaluation harness grades 34 tasks on the final database state. Work in progress. Python, LangGraph, SQLite, Gemini." /></a>
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <a href="https://github.com/wickyhien18/ai-invoice-accounting"><img width="100%" src="./assets/card-ai-invoice-accounting.svg" alt="AI Invoice Accounting: team project, AI-assisted invoice data entry for accountants. My part: the OCR stage that reads invoices. Python, FastAPI, PaddleOCR, React." /></a>
+  <a href="https://github.com/wickyhien18/ai-invoice-accounting"><img width="100%" src="https://cdn.jsdelivr.net/gh/wickyhien18/wickyhien18@main/assets/card-ai-invoice-accounting.svg" alt="AI Invoice Accounting: team project, AI-assisted invoice data entry for accountants. My part: the OCR stage that reads invoices. Python, FastAPI, PaddleOCR, React." /></a>
 </p>
 
 ### Project details
@@ -116,12 +116,12 @@ A full-stack pharmacy e-commerce platform, and the project where I learned to sh
 
 </details>
 
-<img width="100%" src="./assets/divider.svg" alt="" />
+<img width="100%" src="https://cdn.jsdelivr.net/gh/wickyhien18/wickyhien18@main/assets/divider.svg" alt="" />
 
 ## Toolkit
 
 <p align="center">
-  <img width="100%" src="./assets/toolkit.svg" alt="Toolkit. LLM apps: RAG, agents, LangChain, LangGraph, Qdrant, Chroma, prompting. ML and evaluation: PyTorch, scikit-learn, CRNN-CTC, PaddleOCR, evaluation. Backend: FastAPI, Express, REST, JWT and RBAC, layered architecture. Data: PostgreSQL, Prisma, Redis, SQLite. Frontend: React, Next.js, Tailwind. Tooling: Git, GitHub Actions, Docker, Postman, Supabase. Languages: Python, JavaScript, TypeScript (basic), SQL." />
+  <img width="100%" src="https://cdn.jsdelivr.net/gh/wickyhien18/wickyhien18@main/assets/toolkit.svg" alt="Toolkit. LLM apps: RAG, agents, LangChain, LangGraph, Qdrant, Chroma, prompting. ML and evaluation: PyTorch, scikit-learn, CRNN-CTC, PaddleOCR, evaluation. Backend: FastAPI, Express, REST, JWT and RBAC, layered architecture. Data: PostgreSQL, Prisma, Redis, SQLite. Frontend: React, Next.js, Tailwind. Tooling: Git, GitHub Actions, Docker, Postman, Supabase. Languages: Python, JavaScript, TypeScript (basic), SQL." />
 </p>
 
 ## Off the clock
@@ -129,11 +129,11 @@ A full-stack pharmacy e-commerce platform, and the project where I learned to sh
 I play roguelikes and deckbuilders. The odd one out is The Farmer Was Replaced, a game where you automate a farm by writing code.
 
 <p align="center">
-  <img width="100%" src="./assets/games.svg" alt="Games I play: Balatro (poker roguelike), Slay the Spire (deckbuilder), Darkest Dungeon (gothic turn-based RPG), Risk of Rain 2 (co-op roguelike shooter), Megabonk (3D survivors-like), Tiny Rogues (action roguelike), Absolum (beat 'em up roguelite), Clover Pit (slot-machine roguelike)." />
+  <img width="100%" src="https://cdn.jsdelivr.net/gh/wickyhien18/wickyhien18@main/assets/games.svg" alt="Games I play: Balatro (poker roguelike), Slay the Spire (deckbuilder), Darkest Dungeon (gothic turn-based RPG), Risk of Rain 2 (co-op roguelike shooter), Megabonk (3D survivors-like), Tiny Rogues (action roguelike), Absolum (beat 'em up roguelite), Clover Pit (slot-machine roguelike)." />
 </p>
 
-<img width="100%" src="./assets/divider.svg" alt="" />
+<img width="100%" src="https://cdn.jsdelivr.net/gh/wickyhien18/wickyhien18@main/assets/divider.svg" alt="" />
 
 <p align="center">
-  <img width="100%" src="./assets/footer.svg" alt="GG. Start another run. Thanks for reading." />
+  <img width="100%" src="https://cdn.jsdelivr.net/gh/wickyhien18/wickyhien18@main/assets/footer.svg" alt="GG. Start another run. Thanks for reading." />
 </p>
